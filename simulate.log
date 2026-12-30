@@ -1,0 +1,133 @@
+Time resolution is 1 ps
+[0] Driver: resetting
+[20000] Driver: done resetting
+[35000] SCB: Read when EMPTY
+[45000] DRV RD: data_op=0 full=0 empty=1
+[65000] SCB: Read when EMPTY
+[75000] DRV RD: data_op=0 full=0 empty=1
+[95000] SCB: Read when EMPTY
+[105000] DRV RD: data_op=0 full=0 empty=1
+[125000] SCB: Read when EMPTY
+[135000] DRV RD: data_op=0 full=0 empty=1
+[155000] DRV WR: data_in=17f0a03a full=0 empty=1
+[155000] SCB WRITE: data=17f0a03a size=1
+[175000] DRV WR: data_in=f96a2aa4 full=0 empty=0
+[175000] SCB WRITE: data=f96a2aa4 size=2
+[205000] DRV RD: data_op=17f0a03a full=0 empty=0
+[205000] SCB PASS: exp=17f0a03a got=17f0a03a
+[235000] DRV RD: data_op=f96a2aa4 full=0 empty=1
+[235000] SCB PASS: exp=f96a2aa4 got=f96a2aa4
+[255000] DRV WR: data_in=c5f26243 full=0 empty=1
+[255000] SCB WRITE: data=c5f26243 size=1
+[275000] DRV WR: data_in=db50b48f full=0 empty=0
+[275000] SCB WRITE: data=db50b48f size=2
+[295000] DRV WR: data_in=e9ab3291 full=0 empty=0
+[295000] SCB WRITE: data=e9ab3291 size=3
+[325000] DRV RD: data_op=c5f26243 full=0 empty=0
+[325000] SCB PASS: exp=c5f26243 got=c5f26243
+[345000] DRV WR: data_in=8e20fb40 full=0 empty=0
+[345000] SCB WRITE: data=8e20fb40 size=3
+[375000] DRV RD: data_op=db50b48f full=0 empty=0
+[375000] SCB PASS: exp=db50b48f got=db50b48f
+[395000] DRV WR: data_in=25c93c29 full=0 empty=0
+[395000] SCB WRITE: data=25c93c29 size=3
+[425000] DRV RD: data_op=e9ab3291 full=0 empty=0
+[425000] SCB PASS: exp=e9ab3291 got=e9ab3291
+[455000] DRV RD: data_op=8e20fb40 full=0 empty=0
+[455000] SCB PASS: exp=8e20fb40 got=8e20fb40
+[475000] DRV WR: data_in=9dad2c3c full=0 empty=0
+[475000] SCB WRITE: data=9dad2c3c size=2
+[505000] DRV RD: data_op=25c93c29 full=0 empty=0
+[505000] SCB PASS: exp=25c93c29 got=25c93c29
+[525000] DRV WR: data_in=970a00f7 full=0 empty=0
+[525000] SCB WRITE: data=970a00f7 size=2
+[555000] DRV RD: data_op=9dad2c3c full=0 empty=0
+[555000] SCB PASS: exp=9dad2c3c got=9dad2c3c
+[575000] DRV WR: data_in=880fc8fc full=0 empty=0
+[575000] SCB WRITE: data=880fc8fc size=2
+[605000] DRV RD: data_op=970a00f7 full=0 empty=0
+[605000] SCB PASS: exp=970a00f7 got=970a00f7
+[625000] DRV WR: data_in=cc0ac72e full=0 empty=0
+[625000] SCB WRITE: data=cc0ac72e size=2
+[645000] DRV WR: data_in=93d0f7b6 full=0 empty=0
+[645000] SCB WRITE: data=93d0f7b6 size=3
+[675000] DRV RD: data_op=880fc8fc full=0 empty=0
+[675000] SCB PASS: exp=880fc8fc got=880fc8fc
+[695000] DRV WR: data_in=b3345acb full=0 empty=0
+[695000] SCB WRITE: data=b3345acb size=3
+[715000] DRV WR: data_in=dfe9ea92 full=0 empty=0
+[715000] SCB WRITE: data=dfe9ea92 size=4
+[745000] DRV RD: data_op=cc0ac72e full=0 empty=0
+[745000] SCB PASS: exp=cc0ac72e got=cc0ac72e
+[775000] DRV RD: data_op=93d0f7b6 full=0 empty=0
+[775000] SCB PASS: exp=93d0f7b6 got=93d0f7b6
+[795000] DRV WR: data_in=13cdc244 full=0 empty=0
+[795000] SCB WRITE: data=13cdc244 size=3
+[825000] DRV RD: data_op=b3345acb full=0 empty=0
+[825000] SCB PASS: exp=b3345acb got=b3345acb
+[855000] DRV RD: data_op=dfe9ea92 full=0 empty=0
+[855000] SCB PASS: exp=dfe9ea92 got=dfe9ea92
+[885000] DRV RD: data_op=13cdc244 full=0 empty=1
+[885000] SCB PASS: exp=13cdc244 got=13cdc244
+[905000] DRV WR: data_in=eee24cd full=0 empty=1
+[905000] SCB WRITE: data=0eee24cd size=1
+[925000] DRV WR: data_in=b608f138 full=0 empty=0
+[925000] SCB WRITE: data=b608f138 size=2
+[945000] DRV WR: data_in=ab538b9c full=0 empty=0
+[945000] SCB WRITE: data=ab538b9c size=3
+[975000] DRV RD: data_op=eee24cd full=0 empty=0
+[975000] SCB PASS: exp=0eee24cd got=0eee24cd
+[995000] DRV WR: data_in=da1015c2 full=0 empty=0
+[995000] SCB WRITE: data=da1015c2 size=3
+[1015000] DRV WR: data_in=e1ffd9c3 full=0 empty=0
+[1015000] SCB WRITE: data=e1ffd9c3 size=4
+[1045000] DRV RD: data_op=b608f138 full=0 empty=0
+[1045000] SCB PASS: exp=b608f138 got=b608f138
+[1075000] DRV RD: data_op=ab538b9c full=0 empty=0
+[1075000] SCB PASS: exp=ab538b9c got=ab538b9c
+[1095000] DRV WR: data_in=f8e59274 full=0 empty=0
+[1095000] SCB WRITE: data=f8e59274 size=3
+[1125000] DRV RD: data_op=da1015c2 full=0 empty=0
+[1125000] SCB PASS: exp=da1015c2 got=da1015c2
+[1145000] DRV WR: data_in=cd0ecd4a full=0 empty=0
+[1145000] SCB WRITE: data=cd0ecd4a size=3
+[1165000] DRV WR: data_in=272ae10f full=0 empty=0
+[1165000] SCB WRITE: data=272ae10f size=4
+[1185000] DRV WR: data_in=bb44111e full=0 empty=0
+[1185000] SCB WRITE: data=bb44111e size=5
+[1215000] DRV RD: data_op=e1ffd9c3 full=0 empty=0
+[1215000] SCB PASS: exp=e1ffd9c3 got=e1ffd9c3
+[1245000] DRV RD: data_op=f8e59274 full=0 empty=0
+[1245000] SCB PASS: exp=f8e59274 got=f8e59274
+[1265000] DRV WR: data_in=e742a223 full=0 empty=0
+[1265000] SCB WRITE: data=e742a223 size=4
+[1285000] DRV WR: data_in=b2cf6c13 full=0 empty=0
+[1285000] SCB WRITE: data=b2cf6c13 size=5
+[1305000] DRV WR: data_in=ec6381e2 full=0 empty=0
+[1305000] SCB WRITE: data=ec6381e2 size=6
+[1335000] DRV RD: data_op=cd0ecd4a full=0 empty=0
+[1335000] SCB PASS: exp=cd0ecd4a got=cd0ecd4a
+[1355000] DRV WR: data_in=9bbf147d full=0 empty=0
+[1355000] SCB WRITE: data=9bbf147d size=6
+[1385000] DRV RD: data_op=272ae10f full=0 empty=0
+[1385000] SCB PASS: exp=272ae10f got=272ae10f
+[1405000] DRV WR: data_in=95c6a9b0 full=0 empty=0
+[1405000] SCB WRITE: data=95c6a9b0 size=6
+[1435000] DRV RD: data_op=bb44111e full=0 empty=0
+[1435000] SCB PASS: exp=bb44111e got=bb44111e
+[1455000] DRV WR: data_in=dcd31c81 full=0 empty=0
+[1455000] SCB WRITE: data=dcd31c81 size=6
+[1485000] DRV RD: data_op=e742a223 full=0 empty=0
+[1485000] SCB PASS: exp=e742a223 got=e742a223
+[1515000] DRV RD: data_op=b2cf6c13 full=0 empty=0
+[1515000] SCB PASS: exp=b2cf6c13 got=b2cf6c13
+[1535000] DRV WR: data_in=bd1ae868 full=0 empty=0
+[1535000] SCB WRITE: data=bd1ae868 size=5
+[1565000] DRV RD: data_op=ec6381e2 full=0 empty=0
+[1565000] SCB PASS: exp=ec6381e2 got=ec6381e2
+[1595000] DRV RD: data_op=9bbf147d full=0 empty=0
+[1595000] SCB PASS: exp=9bbf147d got=9bbf147d
+[1625000] DRV RD: data_op=95c6a9b0 full=0 empty=0
+[1625000] SCB PASS: exp=95c6a9b0 got=95c6a9b0
+$finish called at time : 1675 ns : File "C:/Users/vikas/fifo_with_layered_tb/fifo_with_layered_tb.srcs/sim_1/new/envi.sv" Line 51
+$finish called at time : 1675 ns : File "C:/Users/vikas/fifo_with_layered_tb/fifo_with_layered_tb.srcs/sim_1/new/test.sv" Line 6
